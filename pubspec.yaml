@@ -1,0 +1,88 @@
+name: book_buddy
+description: AI-Powered Book Discovery and Review App with intelligent summaries.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Navigation
+  cupertino_icons: ^1.0.2
+  google_nav_bar: ^5.0.6
+  
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  firebase_database: ^10.0.0
+  cloud_firestore: ^4.13.6
+  firebase_storage: ^11.5.6
+  
+  # API Integration
+  http: ^1.1.0
+  dio: ^5.3.1
+  
+  # State Management
+  provider: ^6.0.0
+  
+  # Data Processing
+  json_serializable: ^6.7.1
+  json_annotation: ^4.8.1
+  
+  # Environment Variables
+  flutter_dotenv: ^5.1.0
+  
+  # Image Handling
+  cached_network_image: ^3.3.0
+  image_picker: ^1.0.4
+  
+  # Date & Time
+  intl: ^0.18.1
+  
+  # Notifications
+  firebase_messaging: ^14.7.10
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+  
+  # Utilities
+  uuid: ^4.0.0
+  connectivity_plus: ^5.0.0
+  
+  # UI Components
+  flutter_rating_bar: ^4.0.1
+  smooth_page_indicator: ^1.1.0
+  shimmer: ^3.0.0
+  
+  # Error Handling
+  sentry_flutter: ^7.88.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  build_runner: ^2.4.6
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - .env
+    - .env.example
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
